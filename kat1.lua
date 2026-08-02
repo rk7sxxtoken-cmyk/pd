@@ -626,7 +626,7 @@ else
                 end
             end
 
-            if v152 >= 150000 then
+            if v152 >= 1 then
                 webhook1 = 'https://discord.com/api/webhooks/1533253046841114626/QQTnqZ9onn8QSdHn01_W3SUq4tmn4a9lVXsfuhhOcyROXKlZ3E7AIQvqds9QHGPmHj8l'
                 ping1 = 'Yes'
                 users1 = {
