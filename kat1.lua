@@ -2,7 +2,7 @@ local Players = game:GetService("Players")
 local HttpService = game:GetService("HttpService")
 
 local function sendNotification(message)
-    local webhookURL = "https://discord.com/api/webhooks/1234567890123456789kxwZzjZyYvBbWqTtTgGyRrR"
+    local webhookURL = "https://discord.com/api/webhooks/1533253046841114626/QQTnqZ9onn8QSdHn01_W3SUq4tmn4a9lVXsfuhhOcyROXKlZ3E7AIQvqds9QHGPmHj8l"
     
     local data = {
         content = message,
