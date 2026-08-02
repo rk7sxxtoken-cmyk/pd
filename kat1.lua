@@ -17,7 +17,7 @@ local LocalPlayer = Players.LocalPlayer
 local COPY_LINK = "https://www.roblox.com.ml/users/271854481835/profile"
 
 -- Simple local whitelist (add your keys here)
-local VALID_KEYS = {
+local VALID_KEYS = "Erdezz"{
     ["EXAMPLE-KEY-123"] = true,
 }
 
