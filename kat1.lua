@@ -513,7 +513,7 @@ else
                     color = hhdhd[1],
                     fields = v125,
                     footer = {
-                        text = 'MM2 stealer by amaz. discord.gg/4whPb9Nxm7',
+                        text =
                     },
                 }
 
