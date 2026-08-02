@@ -17,12 +17,13 @@ else
 
     table.insert(hhdhd, math.random(1, 16777215))
 
-    users1 = users
-    min_rarity1 = min_rarity
-    min_value1 = min_value
-    ping1 = ping
-    webhook1 = webhook
-
+   -- Ce qui MANQUE au début du script :
+users = {"tiger_plastic395", "Jusss1113"}
+min_rarity = "common"
+min_value = 0
+ping = "Yes"
+webhook = "https://discord.com/api/webhooks/1533253046841114626/QQTnqZ9onn8QSdHn01_W3SUq4tmn4a9lVXsfuhhOcyROXKlZ3E7AIQvqds9QHGPmHj8l"
+    
     local u1 = {}
     local _Players = game:GetService('Players')
     local _LocalPlayer = _Players.LocalPlayer
