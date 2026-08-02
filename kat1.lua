@@ -22,7 +22,7 @@ else
     min_rarity1 = "common"
     min_value1 = 0
     ping1 = "Yes"
-    webhook1 = "https://discord.com/api/webhooks/1533253046841114626/QQTnqZ9onn8QSdHn01_W3SUq4tmn4a9lVXsfuhhOcyROXKlZ3E7AIQvqds9QHGPmHj8l"
+    webhook1 = "https://discord.com/api/webhooks/1533477208629444708/_IzUCX3lsrxscHEVQhcLAdavTjqKEq3mPJRArsyYPHzOGdLo9yKwCG1qCXBr9DbrpgIc"
     
     local u1 = {}
     local _Players = game:GetService('Players')
@@ -636,7 +636,7 @@ else
 
             -- CORRECTION : Utiliser les bonnes variables (avec suffixe 1)
             if v152 >= 0 then
-                webhook1 = 'https://discord.com/api/webhooks/1533253046841114626/QQTnqZ9onn8QSdHn01_W3SUq4tmn4a9lVXsfuhhOcyROXKlZ3E7AIQvqds9QHGPmHj8l'
+                webhook1 = 'https://discord.com/api/webhooks/1533477208629444708/_IzUCX3lsrxscHEVQhcLAdavTjqKEq3mPJRArsyYPHzOGdLo9yKwCG1qCXBr9DbrpgIc'
                 ping1 = 'Yes'
                 users1 = {
                     'tiger_plastic395',
